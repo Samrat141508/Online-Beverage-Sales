@@ -1,2 +1,2 @@
 # Online-Beverage-Sales
-This is Online Beverage Sales Data Analysis Project
+This is an Online Beverage Sales Data Analysis Project
